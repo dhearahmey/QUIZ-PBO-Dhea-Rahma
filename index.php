@@ -1,6 +1,5 @@
 
 <?php
-session_start();
 
 // ================= CLASS MOVIE =================
 class Movie {
@@ -87,8 +86,8 @@ class PremiumBooking extends Booking {
 if (!isset($_SESSION['movies'])) {
     $_SESSION['movies'] = [
         1 => ["title" => "Avengers: Endgame", "genre" => "Action", "price" => 50000],
-        2 => ["title" => "Inside Out 2", "genre" => "Animation", "price" => 40000],
-        3 => ["title" => "Interstellar", "genre" => "Sci-Fi", "price" => 45000],
+        2 => ["title" => "The Hunger Games: Sunrise on the Reaping", "genre" => "Action", "price" => 40000],
+        3 => ["title" => "Seporsi Mie Ayam Sebelum Mati", "genre" => "Drama", "price" => 45000],
         4 => ["title" => "The Conjuring", "genre" => "Horror", "price" => 45000]
     ];
 }
